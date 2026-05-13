@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TINAT – Master Your Mind, Master Your Time</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400;600&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ===== CREATOR BANNER ===== -->
+    <div class="creator-banner">
+        <span class="creator-label">CREATED BY</span>
+        <span class="creator-name">BEREKET KASAHUN</span>
+    </div>
+
+    <!-- ===== HEADER / NAV ===== -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-t">T</span>INAT
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#tips" class="nav-link">Tips</a></li>
+                <li><a href="#strategies" class="nav-link">Strategies</a></li>
+                <li><a href="#time" class="nav-link">Time</a></li>
+                <li><a href="#focus" class="nav-link">Focus</a></li>
+                <li><a href="#routine" class="nav-link">Routine</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="theme-icon">◐</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+            <div class="hero-grid"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge reveal">PRODUCTIVITY PLATFORM</div>
+            <h1 class="hero-title reveal">
+                Master Your Mind.<br />
+                <span class="accent-text">Master Your Time.</span>
+            </h1>
+            <p class="hero-subtitle reveal">
+                TINAT is your science-backed companion for deep focus, smart study habits,
+                and unstoppable daily momentum. Unlock the student inside you.
+            </p>
+            <div class="hero-ctas reveal">
+                <a href="#strategies" class="btn btn-primary">Start Learning →</a>
+                <a href="#timer" class="btn btn-ghost">Try Study Timer</a>
+            </div>
+            <div class="hero-stats reveal">
+                <div class="stat">
+                    <span class="stat-num" data-target="47">0</span><span>%</span>
+                    <p>Focus Increase</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num" data-target="12">0</span><span>+</span>
+                    <p>Study Techniques</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num" data-target="5000">0</span><span>+</span>
+                    <p>Students Helped</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ===== QUOTE TICKER ===== -->
+    <div class="quote-ticker">
+        <div class="ticker-track" id="tickerTrack">
+            <span>"The secret of getting ahead is getting started." — Mark Twain</span>
+            <span>"Focus is a matter of deciding what things you're not going to do." — John Carmack</span>
+            <span>"An investment in knowledge pays the best interest." — Benjamin Franklin</span>
+            <span>"You don't rise to the level of your goals, you fall to the level of your systems." — James
+                Clear</span>
+            <span>"Discipline is the bridge between goals and accomplishment." — Jim Rohn</span>
+        </div>
+    </div>
+
+    <!-- ===== PRODUCTIVITY TIPS ===== -->
+    <section class="section" id="tips">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">01 / TIPS</span>
+                <h2 class="section-title">Productivity <em>Unlocked</em></h2>
+                <p class="section-sub">Five principles that separate high achievers from the rest.</p>
+            </div>
+            <div class="tips-grid">
+                <div class="tip-card reveal" data-delay="0">
+                    <div class="card-icon">⚡</div>
+                    <h3>Avoid Distractions</h3>
+                    <p>Use app blockers, silence notifications, and designate phone-free study zones. Every interruption
+                        costs 23 minutes of deep focus recovery.</p>
+                    <div class="card-tag">ENVIRONMENT</div>
+                </div>
+                <div class="tip-card reveal" data-delay="100">
+                    <div class="card-icon">✏️</div>
+                    <h3>Effective Note-Taking</h3>
+                    <p>Use the Cornell Method or mind maps. Writing by hand boosts retention by up to 40% compared to
+                        typing.</p>
+                    <div class="card-tag">MEMORY</div>
+                </div>
+                <div class="tip-card reveal" data-delay="200">
+                    <div class="card-icon">🎯</div>
+                    <h3>Deep Work Method</h3>
+                    <p>Schedule 90-minute uninterrupted blocks for cognitively demanding tasks. Protect these blocks
+                        like appointments.</p>
+                    <div class="card-tag">FOCUS</div>
+                </div>
+                <div class="tip-card reveal" data-delay="300">
+                    <div class="card-icon">🗂️</div>
+                    <h3>Time Blocking</h3>
+                    <p>Assign every hour a job on your calendar. Students who time-block complete 30% more work with
+                        less stress.</p>
+                    <div class="card-tag">PLANNING</div>
+                </div>
+                <div class="tip-card reveal" data-delay="400">
+                    <div class="card-icon">🏔️</div>
+                    <h3>Goal Setting (SMART)</h3>
+                    <p>Set Specific, Measurable, Achievable, Relevant, Time-bound goals. Vague goals produce vague
+                        results.</p>
+                    <div class="card-tag">MINDSET</div>
+                </div>
+                <div class="tip-card tip-card-wide reveal" data-delay="100">
+                    <div class="card-icon">💡</div>
+                    <h3>Daily Tip Generator</h3>
+                    <p id="dailyTip">Click below for your daily productivity insight.</p>
+                    <button class="btn btn-sm" id="tipBtn">New Tip →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STUDY STRATEGIES ===== -->
+    <section class="section section-alt" id="strategies">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">02 / STRATEGIES</span>
+                <h2 class="section-title">Study Smarter, <em>Not Harder</em></h2>
+                <p class="section-sub">Science-proven learning methods used by top universities worldwide.</p>
+            </div>
+            <div class="strategies-layout">
+                <div class="strategy-item reveal" data-delay="0">
+                    <div class="strategy-num">01</div>
+                    <div class="strategy-body">
+                        <h3>Pomodoro Technique</h3>
+                        <p>Study for 25 minutes, rest for 5. After 4 cycles, take a longer 20-minute break. This
+                            rhythmic cycle maintains peak focus while preventing burnout.</p>
+                        <div class="strategy-bar">
+                            <div class="bar-fill" style="--w:92%"></div>
+                        </div>
+                        <span class="strategy-eff">92% Effectiveness</span>
+                    </div>
+                </div>
+                <div class="strategy-item reveal" data-delay="100">
+                    <div class="strategy-num">02</div>
+                    <div class="strategy-body">
+                        <h3>Active Recall</h3>
+                        <p>Instead of re-reading, close your notes and try to retrieve information from memory. This
+                            struggle strengthens neural pathways dramatically.</p>
+                        <div class="strategy-bar">
+                            <div class="bar-fill" style="--w:88%"></div>
+                        </div>
+                        <span class="strategy-eff">88% Effectiveness</span>
+                    </div>
+                </div>
+                <div class="strategy-item reveal" data-delay="200">
+                    <div class="strategy-num">03</div>
+                    <div class="strategy-body">
+                        <h3>Spaced Repetition</h3>
+                        <p>Review material at increasing intervals (1 day, 3 days, 1 week, 2 weeks). This exploits the
+                            "spacing effect" to combat forgetting curves.</p>
+                        <div class="strategy-bar">
+                            <div class="bar-fill" style="--w:95%"></div>
+                        </div>
+                        <span class="strategy-eff">95% Effectiveness</span>
+                    </div>
+                </div>
+                <div class="strategy-item reveal" data-delay="300">
+                    <div class="strategy-num">04</div>
+                    <div class="strategy-body">
+                        <h3>Mind Mapping</h3>
+                        <p>Connect ideas visually with central topics branching outward. Engages both hemispheres of the
+                            brain for holistic understanding.</p>
+                        <div class="strategy-bar">
+                            <div class="bar-fill" style="--w:80%"></div>
+                        </div>
+                        <span class="strategy-eff">80% Effectiveness</span>
+                    </div>
+                </div>
+                <div class="strategy-item reveal" data-delay="400">
+                    <div class="strategy-num">05</div>
+                    <div class="strategy-body">
+                        <h3>Practice Testing</h3>
+                        <p>Take mock exams regularly. Testing yourself is up to 3× more effective than passive
+                            re-reading for long-term retention.</p>
+                        <div class="strategy-bar">
+                            <div class="bar-fill" style="--w:97%"></div>
+                        </div>
+                        <span class="strategy-eff">97% Effectiveness</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STUDY TIMER ===== -->
+    <section class="section timer-section" id="timer">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">TOOL</span>
+                <h2 class="section-title">Pomodoro <em>Timer</em></h2>
+                <p class="section-sub">Start a focused session right now.</p>
+            </div>
+            <div class="timer-card reveal">
+                <div class="timer-modes">
+                    <button class="mode-btn active" data-mode="25" data-break="5">Pomodoro</button>
+                    <button class="mode-btn" data-mode="50" data-break="10">Deep Work</button>
+                    <button class="mode-btn" data-mode="15" data-break="3">Short Sprint</button>
+                </div>
+                <div class="timer-display">
+                    <svg class="timer-ring" viewBox="0 0 220 220">
+                        <circle class="ring-bg" cx="110" cy="110" r="100" />
+                        <circle class="ring-progress" id="ringProgress" cx="110" cy="110" r="100" />
+                    </svg>
+                    <div class="timer-time" id="timerDisplay">25:00</div>
+                    <div class="timer-label" id="timerLabel">FOCUS</div>
+                </div>
+                <div class="timer-controls">
+                    <button class="btn btn-primary" id="timerStart">▶ Start</button>
+                    <button class="btn btn-ghost" id="timerReset">↺ Reset</button>
+                </div>
+                <div class="timer-session">Session <span id="sessionCount">1</span> of 4</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TIME MANAGEMENT ===== -->
+    <section class="section" id="time">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">03 / TIME</span>
+                <h2 class="section-title">Own Your <em>Day</em></h2>
+                <p class="section-sub">Systems that transform chaotic days into structured wins.</p>
+            </div>
+            <div class="time-grid">
+                <div class="time-card reveal" data-delay="0">
+                    <div class="time-icon">🌅</div>
+                    <h3>Daily Planning</h3>
+                    <ul class="time-list">
+                        <li>Write your top 3 priorities every morning</li>
+                        <li>Schedule tasks in 30-minute time blocks</li>
+                        <li>Leave buffer time between sessions</li>
+                        <li>Review and reflect every evening</li>
+                    </ul>
+                </div>
+                <div class="time-card reveal" data-delay="150">
+                    <div class="time-icon">📅</div>
+                    <h3>Weekly Scheduling</h3>
+                    <ul class="time-list">
+                        <li>Sunday planning sessions (15 min)</li>
+                        <li>Batch similar tasks on same days</li>
+                        <li>Schedule one admin day per week</li>
+                        <li>Protect weekends for recovery</li>
+                    </ul>
+                </div>
+                <div class="time-card reveal" data-delay="300">
+                    <div class="time-icon">🎖️</div>
+                    <h3>Prioritization (Eisenhower Matrix)</h3>
+                    <ul class="time-list">
+                        <li>Urgent + Important → Do immediately</li>
+                        <li>Important, not urgent → Schedule it</li>
+                        <li>Urgent, not important → Delegate</li>
+                        <li>Neither → Eliminate ruthlessly</li>
+                    </ul>
+                </div>
+                <div class="time-card reveal" data-delay="450">
+                    <div class="time-icon">📊</div>
+                    <h3>Productivity Tracking</h3>
+                    <ul class="time-list">
+                        <li>Track hours with a study log</li>
+                        <li>Identify your peak energy windows</li>
+                        <li>Monthly review of habits and goals</li>
+                        <li>Adjust systems based on data</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOCUS ===== -->
+    <section class="section section-alt" id="focus">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">04 / FOCUS</span>
+                <h2 class="section-title">Build Unbreakable <em>Concentration</em></h2>
+            </div>
+            <div class="focus-layout">
+                <div class="focus-visual reveal">
+                    <div class="focus-rings">
+                        <div class="f-ring f-ring-1"><span>PHONE FREE</span></div>
+                        <div class="f-ring f-ring-2"><span>ENVIRONMENT</span></div>
+                        <div class="f-ring f-ring-3"><span>DISCIPLINE</span></div>
+                        <div class="f-ring f-ring-4">
+                            <span class="focus-core">DEEP<br />FOCUS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="focus-content reveal" data-delay="200">
+                    <div class="focus-step">
+                        <span class="step-num">01</span>
+                        <div>
+                            <h4>Reduce Phone Distractions</h4>
+                            <p>Put your phone in another room or use grayscale mode. Studies show phones on the desk
+                                reduce cognitive capacity by 10%, even when silent.</p>
+                        </div>
+                    </div>
+                    <div class="focus-step">
+                        <span class="step-num">02</span>
+                        <div>
+                            <h4>Design Your Study Environment</h4>
+                            <p>A dedicated, clean workspace signals your brain it's time to work. Ambient noise at ~70
+                                dB (coffee shop level) enhances creative thinking.</p>
+                        </div>
+                    </div>
+                    <div class="focus-step">
+                        <span class="step-num">03</span>
+                        <div>
+                            <h4>Build Discipline Through Habits</h4>
+                            <p>Start every session with the same ritual: water, clear desk, headphones on. Rituals
+                                reduce the "activation energy" needed to begin.</p>
+                        </div>
+                    </div>
+                    <div class="focus-step">
+                        <span class="step-num">04</span>
+                        <div>
+                            <h4>Improve Concentration Gradually</h4>
+                            <p>Begin with 20-minute focus blocks and extend weekly. Like physical training, attention
+                                span grows with consistent practice.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ROUTINE PLANNER ===== -->
+    <section class="section" id="routine">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">05 / ROUTINE</span>
+                <h2 class="section-title">Build Your <em>Power Routine</em></h2>
+                <p class="section-sub">A sample high-performance student day.</p>
+            </div>
+            <div class="routine-timeline reveal">
+                <div class="timeline-item" data-time="6:00 AM">
+                    <div class="tl-dot"></div>
+                    <div class="tl-content">
+                        <h4>Morning Ritual</h4>
+                        <p>Hydrate, 10-min stretch, review daily goals. No phone for the first 30 minutes.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-time="7:00 AM">
+                    <div class="tl-dot"></div>
+                    <div class="tl-content">
+                        <h4>Deep Work Block #1</h4>
+                        <p>Tackle your hardest subject when your mind is sharpest. 90 minutes, zero interruptions.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-time="9:00 AM">
+                    <div class="tl-dot"></div>
+                    <div class="tl-content">
+                        <h4>Recovery + Review</h4>
+                        <p>Light breakfast, active recall of what you just studied. 30-minute break.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-time="10:00 AM">
+                    <div class="tl-dot"></div>
+                    <div class="tl-content">
+                        <h4>Deep Work Block #2</h4>
+                        <p>Second subject or continuation. Use the Pomodoro timer (3–4 cycles).</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-time="2:00 PM">
+                    <div class="tl-dot"></div>
+                    <div class="tl-content">
+                        <h4>Afternoon Review</h4>
+                        <p>Flashcards, spaced repetition, or practice problems. Lighter cognitive load matches natural
+                            energy dip.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-time="6:00 PM">
+                    <div class="tl-dot"></div>
+                    <div class="tl-content">
+                        <h4>Shutdown Ritual</h4>
+                        <p>Write tomorrow's top 3 tasks. Close all tabs. Brain needs clear "work is done" signal to
+                            recover fully.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-time="10:00 PM">
+                    <div class="tl-dot"></div>
+                    <div class="tl-content">
+                        <h4>Sleep Preparation</h4>
+                        <p>Dim lights 1 hour before bed. Sleep consolidates memory — 8 hours is non-negotiable for
+                            students.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MOTIVATIONAL QUOTES ===== -->
+    <section class="section quotes-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">MOTIVATION</span>
+                <h2 class="section-title">Fuel Your <em>Drive</em></h2>
+            </div>
+            <div class="quote-card reveal" id="quoteCard">
+                <div class="quote-mark">"</div>
+                <blockquote id="quoteText">The secret of getting ahead is getting started.</blockquote>
+                <cite id="quoteAuthor">— Mark Twain</cite>
+                <button class="btn btn-ghost btn-sm" id="quoteBtn">Next Quote →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRODUCTIVITY QUIZ ===== -->
+    <section class="section section-alt quiz-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">INTERACTIVE</span>
+                <h2 class="section-title">What's Your Study <em>Style?</em></h2>
+                <p class="section-sub">Answer 3 quick questions to get personalized advice.</p>
+            </div>
+            <div class="quiz-card reveal" id="quizCard">
+                <div class="quiz-progress-bar">
+                    <div class="quiz-bar-fill" id="quizBarFill"></div>
+                </div>ss
+                <div class="quiz-step" id="quizStep">
+                    <p class="quiz-q" id="quizQuestion"></p>
+                    <div class="quiz-options" id="quizOptions"></div>
+                </div>
+                <div class="quiz-result hidden" id="quizResult">
+                    <div class="result-icon" id="resultIcon"></div>
+                    <h3 id="resultTitle"></h3>
+                    <p id="resultText"></p>
+                    <button class="btn btn-primary btn-sm" id="retakeBtn">Retake Quiz</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section" id="faq">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">06 / FAQ</span>
+                <h2 class="section-title">Common <em>Questions</em></h2>
+            </div>
+            <div class="faq-list reveal">
+                <div class="faq-item">
+                    <button class="faq-q">How long should I study each day?<span class="faq-arrow">↓</span></button>
+                    <div class="faq-a">
+                        <p>Quality beats quantity. Research shows 4–6 hours of focused, deliberate study is more
+                            effective than 10 hours of distracted studying. Use the Pomodoro technique to maximize those
+                            hours.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">What is the best time to study?<span class="faq-arrow">↓</span></button>
+                    <div class="faq-a">
+                        <p>Most people experience peak cognitive performance 2–3 hours after waking. However, track your
+                            own energy levels for a week — everyone's chronobiology is unique. Work with your biology,
+                            not against it.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">How do I stay motivated when studying feels hard?<span
+                            class="faq-arrow">↓</span></button>
+                    <div class="faq-a">
+                        <p>Motivation follows action — don't wait for it. Use the "2-minute rule": commit to just 2
+                            minutes. Once you start, momentum builds. Also, connect your work to your deeper "why" and
+                            celebrate small wins daily.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">Is it better to study in silence or with music?<span
+                            class="faq-arrow">↓</span></button>
+                    <div class="faq-a">
+                        <p>For complex tasks requiring comprehension, silence or ambient soundscapes (brown/white noise)
+                            work best. Lyrical music activates language centers and competes with reading/writing.
+                            Instrumental music can help with repetitive tasks.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">How many breaks should I take while studying?<span
+                            class="faq-arrow">↓</span></button>
+                    <div class="faq-a">
+                        <p>Take a 5-minute break every 25–30 minutes (Pomodoro method) and a longer 20-minute break
+                            every 90 minutes (ultradian rhythm). During breaks, move your body — don't scroll social
+                            media, which is mentally taxing.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">How can I improve my memory for exams?<span
+                            class="faq-arrow">↓</span></button>
+                    <div class="faq-a">
+                        <p>Combine active recall (self-testing), spaced repetition (reviewing at intervals), and
+                            elaborative interrogation (asking "why?" about each concept). Sleep and exercise are also
+                            powerful memory consolidators — prioritize both.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo"><span class="logo-t">T</span>INAT</div>
+                    <p>Empowering students to achieve more through science-backed productivity systems.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h5>Navigate</h5>
+                    <a href="#tips">Productivity Tips</a>
+                    <a href="#strategies">Study Strategies</a>
+                    <a href="#time">Time Management</a>
+                    <a href="#focus">Focus</a>
+                    <a href="#routine">Routine</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+                <div class="footer-links-group">
+                    <h5>Tools</h5>
+                    <a href="#timer">Pomodoro Timer</a>
+                    <a href=".quiz-section">Productivity Quiz</a>
+                    <a href="#tips">Daily Tip Generator</a>
+                    <a href=".quotes-section">Quote Generator</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 TINAT. Crafted with purpose by <strong>Bereket Kasahun</strong>.</p>
+                <p class="footer-mono">MASTER YOUR MIND · MASTER YOUR TIME</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
